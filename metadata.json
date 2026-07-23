@@ -1,0 +1,6 @@
+{
+  "name": "FactoryOS 360",
+  "description": "Enterprise Manufacturing ERP for SMEs — Production, Orders, Machines, Inventory, Quality, HR & Accounting in one unified platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
